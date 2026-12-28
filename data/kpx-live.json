@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
   "kind": "kpx-generation",
-  "fetchedAt": "2026-12-28T02:22:31.260Z",
+  "fetchedAt": "2026-12-28T09:59:53.433Z",
   "sourceUrl": "https://www.kpx.or.kr/powerSource.es?device=chart&mid=a10404030000",
   "payload": {
-    "asOf": "2026-12-28 11:15",
-    "generationMw": 89300,
+    "asOf": "2026-12-28 18:55",
+    "generationMw": 80949,
     "reportedMarketDemandMw": null,
     "estimatedTotalDemandMw": null,
-    "pumpedStorageLoadMw": 427,
-    "carbonIntensity": 430,
-    "emissionsTonnesPerHour": 38394,
-    "renewableShare": 15.494107311458102,
-    "knownLowCarbonShare": 34.22297273715488,
+    "pumpedStorageLoadMw": 0,
+    "carbonIntensity": 467,
+    "emissionsTonnesPerHour": 36475,
+    "renewableShare": 6.688919524089648,
+    "knownLowCarbonShare": 26.291655115315514,
     "sources": [
       {
         "key": "coal",
         "label": "Coal",
         "labelKo": "석탄",
         "color": "#8a6d5e",
-        "mw": 29473,
-        "share": 33.00413596178489,
+        "mw": 28634,
+        "share": 35.37254834986644,
         "factor": 820
       },
       {
@@ -28,8 +28,8 @@
         "label": "Gas",
         "labelKo": "가스",
         "color": "#ff8552",
-        "mw": 25791,
-        "share": 28.881672891990323,
+        "mw": 23798,
+        "share": 29.398630805877033,
         "factor": 490
       },
       {
@@ -37,35 +37,35 @@
         "label": "Nuclear",
         "labelKo": "원자력",
         "color": "#ccff3e",
-        "mw": 20012,
-        "share": 22.409858779243354,
+        "mw": 20011,
+        "share": 24.72074766187632,
         "factor": 12
-      },
-      {
-        "key": "solar",
-        "label": "Solar",
-        "labelKo": "태양광",
-        "color": "#ffd75a",
-        "mw": 9472,
-        "share": 10.607188324596141,
-        "factor": 48
       },
       {
         "key": "otherRenewables",
         "label": "Other renewables",
         "labelKo": "기타 신재생",
         "color": "#58d2a0",
-        "mw": 3287,
-        "share": 3.680993353546571,
+        "mw": 4143,
+        "share": 5.118012070650453,
         "factor": 230
+      },
+      {
+        "key": "pumpedStorage",
+        "label": "Pumped storage",
+        "labelKo": "양수",
+        "color": "#5c7b82",
+        "mw": 2904,
+        "share": 3.587196522974957,
+        "factor": null
       },
       {
         "key": "wind",
         "label": "Wind",
         "labelKo": "풍력",
         "color": "#58c8ff",
-        "mw": 774,
-        "share": 0.8667603787395743,
+        "mw": 898,
+        "share": 1.109397165325287,
         "factor": 11
       },
       {
@@ -73,8 +73,8 @@
         "label": "Hydro",
         "labelKo": "수력",
         "color": "#4f7dff",
-        "mw": 303,
-        "share": 0.339165254575816,
+        "mw": 374,
+        "share": 0.4615102881139087,
         "factor": 24
       },
       {
@@ -83,7 +83,7 @@
         "labelKo": "유류",
         "color": "#b596ff",
         "mw": 188,
-        "share": 0.21022505552333132,
+        "share": 0.23195713531559983,
         "factor": 650
       }
     ],
@@ -1039,6 +1039,650 @@
         "attributedGenerationMw": 89300,
         "carbonIntensity": 430,
         "emissionsTonnesPerHour": 38394
+      },
+      {
+        "asOf": "2026-12-28 11:20",
+        "generationMw": 89544,
+        "attributedGenerationMw": 89544,
+        "carbonIntensity": 429,
+        "emissionsTonnesPerHour": 38404
+      },
+      {
+        "asOf": "2026-12-28 11:25",
+        "generationMw": 89326,
+        "attributedGenerationMw": 89326,
+        "carbonIntensity": 427,
+        "emissionsTonnesPerHour": 38114
+      },
+      {
+        "asOf": "2026-12-28 11:30",
+        "generationMw": 89247,
+        "attributedGenerationMw": 89247,
+        "carbonIntensity": 425,
+        "emissionsTonnesPerHour": 37957
+      },
+      {
+        "asOf": "2026-12-28 11:35",
+        "generationMw": 88798,
+        "attributedGenerationMw": 88798,
+        "carbonIntensity": 424,
+        "emissionsTonnesPerHour": 37627
+      },
+      {
+        "asOf": "2026-12-28 11:40",
+        "generationMw": 89085,
+        "attributedGenerationMw": 89085,
+        "carbonIntensity": 420,
+        "emissionsTonnesPerHour": 37425
+      },
+      {
+        "asOf": "2026-12-28 11:45",
+        "generationMw": 89318,
+        "attributedGenerationMw": 89318,
+        "carbonIntensity": 418,
+        "emissionsTonnesPerHour": 37322
+      },
+      {
+        "asOf": "2026-12-28 11:50",
+        "generationMw": 89411,
+        "attributedGenerationMw": 89411,
+        "carbonIntensity": 416,
+        "emissionsTonnesPerHour": 37206
+      },
+      {
+        "asOf": "2026-12-28 11:55",
+        "generationMw": 88685,
+        "attributedGenerationMw": 88685,
+        "carbonIntensity": 415,
+        "emissionsTonnesPerHour": 36820
+      },
+      {
+        "asOf": "2026-12-28 12:00",
+        "generationMw": 87939,
+        "attributedGenerationMw": 87939,
+        "carbonIntensity": 414,
+        "emissionsTonnesPerHour": 36412
+      },
+      {
+        "asOf": "2026-12-28 12:05",
+        "generationMw": 87596,
+        "attributedGenerationMw": 87596,
+        "carbonIntensity": 412,
+        "emissionsTonnesPerHour": 36127
+      },
+      {
+        "asOf": "2026-12-28 12:10",
+        "generationMw": 87551,
+        "attributedGenerationMw": 87551,
+        "carbonIntensity": 411,
+        "emissionsTonnesPerHour": 35990
+      },
+      {
+        "asOf": "2026-12-28 12:15",
+        "generationMw": 87688,
+        "attributedGenerationMw": 87688,
+        "carbonIntensity": 410,
+        "emissionsTonnesPerHour": 35944
+      },
+      {
+        "asOf": "2026-12-28 12:20",
+        "generationMw": 87792,
+        "attributedGenerationMw": 87792,
+        "carbonIntensity": 408,
+        "emissionsTonnesPerHour": 35809
+      },
+      {
+        "asOf": "2026-12-28 12:25",
+        "generationMw": 87326,
+        "attributedGenerationMw": 87326,
+        "carbonIntensity": 408,
+        "emissionsTonnesPerHour": 35648
+      },
+      {
+        "asOf": "2026-12-28 12:30",
+        "generationMw": 86659,
+        "attributedGenerationMw": 86659,
+        "carbonIntensity": 412,
+        "emissionsTonnesPerHour": 35672
+      },
+      {
+        "asOf": "2026-12-28 12:35",
+        "generationMw": 86830,
+        "attributedGenerationMw": 86830,
+        "carbonIntensity": 409,
+        "emissionsTonnesPerHour": 35474
+      },
+      {
+        "asOf": "2026-12-28 12:40",
+        "generationMw": 86760,
+        "attributedGenerationMw": 86760,
+        "carbonIntensity": 411,
+        "emissionsTonnesPerHour": 35684
+      },
+      {
+        "asOf": "2026-12-28 12:45",
+        "generationMw": 87265,
+        "attributedGenerationMw": 87265,
+        "carbonIntensity": 408,
+        "emissionsTonnesPerHour": 35583
+      },
+      {
+        "asOf": "2026-12-28 12:50",
+        "generationMw": 86694,
+        "attributedGenerationMw": 86694,
+        "carbonIntensity": 409,
+        "emissionsTonnesPerHour": 35448
+      },
+      {
+        "asOf": "2026-12-28 12:55",
+        "generationMw": 87279,
+        "attributedGenerationMw": 87279,
+        "carbonIntensity": 409,
+        "emissionsTonnesPerHour": 35676
+      },
+      {
+        "asOf": "2026-12-28 13:00",
+        "generationMw": 87775,
+        "attributedGenerationMw": 87775,
+        "carbonIntensity": 411,
+        "emissionsTonnesPerHour": 36116
+      },
+      {
+        "asOf": "2026-12-28 13:05",
+        "generationMw": 88470,
+        "attributedGenerationMw": 88470,
+        "carbonIntensity": 413,
+        "emissionsTonnesPerHour": 36542
+      },
+      {
+        "asOf": "2026-12-28 13:10",
+        "generationMw": 88729,
+        "attributedGenerationMw": 88729,
+        "carbonIntensity": 414,
+        "emissionsTonnesPerHour": 36706
+      },
+      {
+        "asOf": "2026-12-28 13:15",
+        "generationMw": 88810,
+        "attributedGenerationMw": 88810,
+        "carbonIntensity": 414,
+        "emissionsTonnesPerHour": 36798
+      },
+      {
+        "asOf": "2026-12-28 13:20",
+        "generationMw": 88731,
+        "attributedGenerationMw": 88731,
+        "carbonIntensity": 416,
+        "emissionsTonnesPerHour": 36930
+      },
+      {
+        "asOf": "2026-12-28 13:25",
+        "generationMw": 88954,
+        "attributedGenerationMw": 88954,
+        "carbonIntensity": 416,
+        "emissionsTonnesPerHour": 37010
+      },
+      {
+        "asOf": "2026-12-28 13:30",
+        "generationMw": 88987,
+        "attributedGenerationMw": 88987,
+        "carbonIntensity": 418,
+        "emissionsTonnesPerHour": 37192
+      },
+      {
+        "asOf": "2026-12-28 13:35",
+        "generationMw": 89784,
+        "attributedGenerationMw": 89784,
+        "carbonIntensity": 416,
+        "emissionsTonnesPerHour": 37374
+      },
+      {
+        "asOf": "2026-12-28 13:40",
+        "generationMw": 89747,
+        "attributedGenerationMw": 89747,
+        "carbonIntensity": 417,
+        "emissionsTonnesPerHour": 37445
+      },
+      {
+        "asOf": "2026-12-28 13:45",
+        "generationMw": 89440,
+        "attributedGenerationMw": 89440,
+        "carbonIntensity": 418,
+        "emissionsTonnesPerHour": 37399
+      },
+      {
+        "asOf": "2026-12-28 13:50",
+        "generationMw": 89328,
+        "attributedGenerationMw": 89328,
+        "carbonIntensity": 419,
+        "emissionsTonnesPerHour": 37394
+      },
+      {
+        "asOf": "2026-12-28 13:55",
+        "generationMw": 89028,
+        "attributedGenerationMw": 89028,
+        "carbonIntensity": 421,
+        "emissionsTonnesPerHour": 37482
+      },
+      {
+        "asOf": "2026-12-28 14:00",
+        "generationMw": 89209,
+        "attributedGenerationMw": 89209,
+        "carbonIntensity": 420,
+        "emissionsTonnesPerHour": 37441
+      },
+      {
+        "asOf": "2026-12-28 14:05",
+        "generationMw": 88899,
+        "attributedGenerationMw": 88899,
+        "carbonIntensity": 422,
+        "emissionsTonnesPerHour": 37502
+      },
+      {
+        "asOf": "2026-12-28 14:10",
+        "generationMw": 88722,
+        "attributedGenerationMw": 88722,
+        "carbonIntensity": 424,
+        "emissionsTonnesPerHour": 37636
+      },
+      {
+        "asOf": "2026-12-28 14:15",
+        "generationMw": 88341,
+        "attributedGenerationMw": 88341,
+        "carbonIntensity": 425,
+        "emissionsTonnesPerHour": 37522
+      },
+      {
+        "asOf": "2026-12-28 14:20",
+        "generationMw": 88326,
+        "attributedGenerationMw": 88326,
+        "carbonIntensity": 420,
+        "emissionsTonnesPerHour": 37117
+      },
+      {
+        "asOf": "2026-12-28 14:25",
+        "generationMw": 88119,
+        "attributedGenerationMw": 88119,
+        "carbonIntensity": 422,
+        "emissionsTonnesPerHour": 37153
+      },
+      {
+        "asOf": "2026-12-28 14:30",
+        "generationMw": 88050,
+        "attributedGenerationMw": 88050,
+        "carbonIntensity": 422,
+        "emissionsTonnesPerHour": 37144
+      },
+      {
+        "asOf": "2026-12-28 14:35",
+        "generationMw": 88106,
+        "attributedGenerationMw": 88106,
+        "carbonIntensity": 422,
+        "emissionsTonnesPerHour": 37163
+      },
+      {
+        "asOf": "2026-12-28 14:40",
+        "generationMw": 87928,
+        "attributedGenerationMw": 87928,
+        "carbonIntensity": 423,
+        "emissionsTonnesPerHour": 37195
+      },
+      {
+        "asOf": "2026-12-28 14:45",
+        "generationMw": 88128,
+        "attributedGenerationMw": 88128,
+        "carbonIntensity": 423,
+        "emissionsTonnesPerHour": 37305
+      },
+      {
+        "asOf": "2026-12-28 14:50",
+        "generationMw": 88003,
+        "attributedGenerationMw": 88003,
+        "carbonIntensity": 423,
+        "emissionsTonnesPerHour": 37229
+      },
+      {
+        "asOf": "2026-12-28 14:55",
+        "generationMw": 88308,
+        "attributedGenerationMw": 88308,
+        "carbonIntensity": 424,
+        "emissionsTonnesPerHour": 37439
+      },
+      {
+        "asOf": "2026-12-28 15:00",
+        "generationMw": 87938,
+        "attributedGenerationMw": 87938,
+        "carbonIntensity": 424,
+        "emissionsTonnesPerHour": 37261
+      },
+      {
+        "asOf": "2026-12-28 15:05",
+        "generationMw": 88094,
+        "attributedGenerationMw": 88094,
+        "carbonIntensity": 424,
+        "emissionsTonnesPerHour": 37331
+      },
+      {
+        "asOf": "2026-12-28 15:10",
+        "generationMw": 87978,
+        "attributedGenerationMw": 87978,
+        "carbonIntensity": 425,
+        "emissionsTonnesPerHour": 37347
+      },
+      {
+        "asOf": "2026-12-28 15:15",
+        "generationMw": 88416,
+        "attributedGenerationMw": 88416,
+        "carbonIntensity": 426,
+        "emissionsTonnesPerHour": 37657
+      },
+      {
+        "asOf": "2026-12-28 15:20",
+        "generationMw": 88681,
+        "attributedGenerationMw": 88681,
+        "carbonIntensity": 427,
+        "emissionsTonnesPerHour": 37899
+      },
+      {
+        "asOf": "2026-12-28 15:25",
+        "generationMw": 89024,
+        "attributedGenerationMw": 89024,
+        "carbonIntensity": 429,
+        "emissionsTonnesPerHour": 38154
+      },
+      {
+        "asOf": "2026-12-28 15:30",
+        "generationMw": 89193,
+        "attributedGenerationMw": 89193,
+        "carbonIntensity": 430,
+        "emissionsTonnesPerHour": 38357
+      },
+      {
+        "asOf": "2026-12-28 15:35",
+        "generationMw": 87208,
+        "attributedGenerationMw": 87208,
+        "carbonIntensity": 440,
+        "emissionsTonnesPerHour": 38345
+      },
+      {
+        "asOf": "2026-12-28 15:40",
+        "generationMw": 87048,
+        "attributedGenerationMw": 87048,
+        "carbonIntensity": 443,
+        "emissionsTonnesPerHour": 38529
+      },
+      {
+        "asOf": "2026-12-28 15:45",
+        "generationMw": 87024,
+        "attributedGenerationMw": 87024,
+        "carbonIntensity": 444,
+        "emissionsTonnesPerHour": 38673
+      },
+      {
+        "asOf": "2026-12-28 15:50",
+        "generationMw": 87226,
+        "attributedGenerationMw": 87226,
+        "carbonIntensity": 445,
+        "emissionsTonnesPerHour": 38773
+      },
+      {
+        "asOf": "2026-12-28 15:55",
+        "generationMw": 87047,
+        "attributedGenerationMw": 87047,
+        "carbonIntensity": 447,
+        "emissionsTonnesPerHour": 38873
+      },
+      {
+        "asOf": "2026-12-28 16:00",
+        "generationMw": 86850,
+        "attributedGenerationMw": 86850,
+        "carbonIntensity": 449,
+        "emissionsTonnesPerHour": 38984
+      },
+      {
+        "asOf": "2026-12-28 16:05",
+        "generationMw": 86076,
+        "attributedGenerationMw": 86076,
+        "carbonIntensity": 451,
+        "emissionsTonnesPerHour": 38781
+      },
+      {
+        "asOf": "2026-12-28 16:10",
+        "generationMw": 85690,
+        "attributedGenerationMw": 85690,
+        "carbonIntensity": 452,
+        "emissionsTonnesPerHour": 38760
+      },
+      {
+        "asOf": "2026-12-28 16:15",
+        "generationMw": 86086,
+        "attributedGenerationMw": 86086,
+        "carbonIntensity": 453,
+        "emissionsTonnesPerHour": 38998
+      },
+      {
+        "asOf": "2026-12-28 16:20",
+        "generationMw": 85918,
+        "attributedGenerationMw": 85918,
+        "carbonIntensity": 456,
+        "emissionsTonnesPerHour": 39186
+      },
+      {
+        "asOf": "2026-12-28 16:25",
+        "generationMw": 86401,
+        "attributedGenerationMw": 86401,
+        "carbonIntensity": 457,
+        "emissionsTonnesPerHour": 39452
+      },
+      {
+        "asOf": "2026-12-28 16:30",
+        "generationMw": 86251,
+        "attributedGenerationMw": 86251,
+        "carbonIntensity": 458,
+        "emissionsTonnesPerHour": 39474
+      },
+      {
+        "asOf": "2026-12-28 16:35",
+        "generationMw": 86534,
+        "attributedGenerationMw": 86534,
+        "carbonIntensity": 458,
+        "emissionsTonnesPerHour": 39661
+      },
+      {
+        "asOf": "2026-12-28 16:40",
+        "generationMw": 86262,
+        "attributedGenerationMw": 86262,
+        "carbonIntensity": 458,
+        "emissionsTonnesPerHour": 39548
+      },
+      {
+        "asOf": "2026-12-28 16:45",
+        "generationMw": 86478,
+        "attributedGenerationMw": 86478,
+        "carbonIntensity": 459,
+        "emissionsTonnesPerHour": 39662
+      },
+      {
+        "asOf": "2026-12-28 16:50",
+        "generationMw": 86600,
+        "attributedGenerationMw": 86600,
+        "carbonIntensity": 460,
+        "emissionsTonnesPerHour": 39820
+      },
+      {
+        "asOf": "2026-12-28 16:55",
+        "generationMw": 86469,
+        "attributedGenerationMw": 86469,
+        "carbonIntensity": 460,
+        "emissionsTonnesPerHour": 39749
+      },
+      {
+        "asOf": "2026-12-28 17:00",
+        "generationMw": 86250,
+        "attributedGenerationMw": 86250,
+        "carbonIntensity": 460,
+        "emissionsTonnesPerHour": 39686
+      },
+      {
+        "asOf": "2026-12-28 17:05",
+        "generationMw": 84019,
+        "attributedGenerationMw": 84019,
+        "carbonIntensity": 469,
+        "emissionsTonnesPerHour": 39369
+      },
+      {
+        "asOf": "2026-12-28 17:10",
+        "generationMw": 84244,
+        "attributedGenerationMw": 84244,
+        "carbonIntensity": 470,
+        "emissionsTonnesPerHour": 39610
+      },
+      {
+        "asOf": "2026-12-28 17:15",
+        "generationMw": 84368,
+        "attributedGenerationMw": 84167,
+        "carbonIntensity": 471,
+        "emissionsTonnesPerHour": 39672
+      },
+      {
+        "asOf": "2026-12-28 17:20",
+        "generationMw": 84556,
+        "attributedGenerationMw": 83923,
+        "carbonIntensity": 472,
+        "emissionsTonnesPerHour": 39620
+      },
+      {
+        "asOf": "2026-12-28 17:25",
+        "generationMw": 84115,
+        "attributedGenerationMw": 82748,
+        "carbonIntensity": 472,
+        "emissionsTonnesPerHour": 39067
+      },
+      {
+        "asOf": "2026-12-28 17:30",
+        "generationMw": 84256,
+        "attributedGenerationMw": 82780,
+        "carbonIntensity": 473,
+        "emissionsTonnesPerHour": 39157
+      },
+      {
+        "asOf": "2026-12-28 17:35",
+        "generationMw": 84109,
+        "attributedGenerationMw": 82079,
+        "carbonIntensity": 472,
+        "emissionsTonnesPerHour": 38722
+      },
+      {
+        "asOf": "2026-12-28 17:40",
+        "generationMw": 84182,
+        "attributedGenerationMw": 81854,
+        "carbonIntensity": 473,
+        "emissionsTonnesPerHour": 38683
+      },
+      {
+        "asOf": "2026-12-28 17:45",
+        "generationMw": 84082,
+        "attributedGenerationMw": 81370,
+        "carbonIntensity": 473,
+        "emissionsTonnesPerHour": 38465
+      },
+      {
+        "asOf": "2026-12-28 17:50",
+        "generationMw": 83754,
+        "attributedGenerationMw": 81060,
+        "carbonIntensity": 472,
+        "emissionsTonnesPerHour": 38295
+      },
+      {
+        "asOf": "2026-12-28 17:55",
+        "generationMw": 83258,
+        "attributedGenerationMw": 80400,
+        "carbonIntensity": 471,
+        "emissionsTonnesPerHour": 37905
+      },
+      {
+        "asOf": "2026-12-28 18:00",
+        "generationMw": 82878,
+        "attributedGenerationMw": 80099,
+        "carbonIntensity": 472,
+        "emissionsTonnesPerHour": 37804
+      },
+      {
+        "asOf": "2026-12-28 18:05",
+        "generationMw": 82321,
+        "attributedGenerationMw": 79465,
+        "carbonIntensity": 471,
+        "emissionsTonnesPerHour": 37399
+      },
+      {
+        "asOf": "2026-12-28 18:10",
+        "generationMw": 82312,
+        "attributedGenerationMw": 79381,
+        "carbonIntensity": 471,
+        "emissionsTonnesPerHour": 37350
+      },
+      {
+        "asOf": "2026-12-28 18:15",
+        "generationMw": 82133,
+        "attributedGenerationMw": 79282,
+        "carbonIntensity": 470,
+        "emissionsTonnesPerHour": 37264
+      },
+      {
+        "asOf": "2026-12-28 18:20",
+        "generationMw": 81761,
+        "attributedGenerationMw": 78946,
+        "carbonIntensity": 469,
+        "emissionsTonnesPerHour": 36995
+      },
+      {
+        "asOf": "2026-12-28 18:25",
+        "generationMw": 81685,
+        "attributedGenerationMw": 78789,
+        "carbonIntensity": 469,
+        "emissionsTonnesPerHour": 36915
+      },
+      {
+        "asOf": "2026-12-28 18:30",
+        "generationMw": 81764,
+        "attributedGenerationMw": 78844,
+        "carbonIntensity": 469,
+        "emissionsTonnesPerHour": 36989
+      },
+      {
+        "asOf": "2026-12-28 18:35",
+        "generationMw": 81711,
+        "attributedGenerationMw": 78824,
+        "carbonIntensity": 469,
+        "emissionsTonnesPerHour": 37002
+      },
+      {
+        "asOf": "2026-12-28 18:40",
+        "generationMw": 81269,
+        "attributedGenerationMw": 78410,
+        "carbonIntensity": 468,
+        "emissionsTonnesPerHour": 36726
+      },
+      {
+        "asOf": "2026-12-28 18:45",
+        "generationMw": 81268,
+        "attributedGenerationMw": 78403,
+        "carbonIntensity": 468,
+        "emissionsTonnesPerHour": 36701
+      },
+      {
+        "asOf": "2026-12-28 18:50",
+        "generationMw": 80925,
+        "attributedGenerationMw": 78046,
+        "carbonIntensity": 467,
+        "emissionsTonnesPerHour": 36464
+      },
+      {
+        "asOf": "2026-12-28 18:55",
+        "generationMw": 80949,
+        "attributedGenerationMw": 78045,
+        "carbonIntensity": 467,
+        "emissionsTonnesPerHour": 36475
       }
     ]
   }
